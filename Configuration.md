@@ -1,7 +1,7 @@
 
 ## Configuration
 
-### Enable the Modude 
+### Enable the Module 
 
 Splash Module should be autromaticaly enabled when you copy files on Magento. 
 
@@ -10,7 +10,7 @@ If it doesn't, follow thiese two steps:
 * Check Module declaration file is present on your server
 
 <p align="center">
-    ![](https://raw.githubusercontent.com/wiki/SplashSync/Magento1/Img/screenshot_1.png)
+    <img src="https://raw.githubusercontent.com/wiki/SplashSync/Magento1/Img/screenshot_1.png">
 </p>
 
 
