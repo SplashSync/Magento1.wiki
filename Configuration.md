@@ -9,7 +9,7 @@ If it doesn't, follow thiese two steps:
 * Clear Magento cache from **System >> Cache Management** 
 * Check Module declaration file is present on your server
 
-![](https://raw.githubusercontent.com/wiki/SplashSync/Magento1/img/screenshot_1.png)
+![](https://raw.githubusercontent.com/wiki/SplashSync/Magento1/Img/screenshot_1.png)
 
 
 ### Connect to your Splash Account
