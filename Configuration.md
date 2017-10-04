@@ -13,17 +13,15 @@ If it doesn't, follow thiese two steps:
     <img src="https://raw.githubusercontent.com/wiki/SplashSync/Magento1/Img/screenshot_1.png">
 </p>
 
-
-
 ### Connect to your Splash Account
 
 First, you need to create access keys for you module in our website. To do so, on Splash workspace, go to **Servers** >> **Add a Server** and note your id & encryption keys. 
 
-![](https://raw.githubusercontent.com/wiki/SplashSync/Wordpress/img/screenshot_2.png)
+![](https://raw.githubusercontent.com/wiki/SplashSync/Magento1/img/screenshot_2.png)
 
 Then, enter the keys on Plugin's configuration (take care not to forget any character). 
 
-![](https://raw.githubusercontent.com/wiki/SplashSync/Wordpress/img/screenshot_3.png)
+![](https://raw.githubusercontent.com/wiki/SplashSync/Magento1/img/screenshot_3.png)
 
 ### Setup default Parameters
 
