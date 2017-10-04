@@ -2,9 +2,14 @@
 ## Configuration
 
 ### Enable the Modude 
-Configuration of your module is available in plugins interface Plugins >> Splash Connector 
 
-![](https://raw.githubusercontent.com/wiki/SplashSync/Wordpress/img/screenshot_1.png)
+Splash Module should be autromaticaly enabled when you copy files on Magento. 
+
+If it doesn't, follow thiese two steps:
+* Clear Magento cache from **System >> Cache Management** 
+* Check Module declaration file is present on your server
+
+![](https://raw.githubusercontent.com/wiki/SplashSync/Magento1/img/screenshot_1.png)
 
 
 ### Connect to your Splash Account
