@@ -3,7 +3,7 @@
 
 ### Enable the Module 
 
-Splash Module should be autromaticaly enabled when you copy files on Magento. 
+Splash Module should be automatically enabled when you copy files on Magento. 
 
 If it doesn't, follow thiese two steps:
 * Clear Magento cache from **System >> Cache Management** 
@@ -12,6 +12,10 @@ If it doesn't, follow thiese two steps:
 <p align="center">
     <img src="https://raw.githubusercontent.com/wiki/SplashSync/Magento1/Img/screenshot_1.png">
 </p>
+
+### Configure the Module 
+
+Splash Module configuration is located on **System >> Cache Management** then **Services >> Splash Sync Connector**. 
 
 ### Connect to your Splash Account
 
@@ -28,13 +32,52 @@ Then, enter the keys on Plugin's configuration (take care not to forget any char
 To work correctly, this module need few parameters to be selected. 
 
 ##### Default User
-Select which user will be used for all actions executed by Splash Module. 
+
+Enter Login & Password of the user that will be used for all actions executed by Splash Module. 
+
+![](https://raw.githubusercontent.com/wiki/SplashSync/Magento1/Img/screenshot_4.png)
+
 We highly recommend creation of a dedicated user for Splash. 
-Be aware Splash Module will take care of Users rights policy, this user must have appropriated right on Prestashop.
+
+Be aware Splash Module will take care of Users rights policy, this user must have appropriated right on Magento.
+
+##### Fields Translation
+
+With Splash, it is possible to sync Multilingual fields. This is mainly used for Products Catalogs synchronization.
+
+If your store only uses a single language, leave this parameter to **No** and select your store language.  
+
+![](https://raw.githubusercontent.com/wiki/SplashSync/Magento1/Img/screenshot_5.png)
+
+If you have a multilingual store, select **Yes** and an option will be shown on each Store View to select associated language. 
+
+![](https://raw.githubusercontent.com/wiki/SplashSync/Magento1/Img/screenshot_6.png)
+
+##### Customers Synchronization
+
+If you decide to import Customers from another site, you must define here the website Splash should use on Magento to create their profiles. 
+
+![](https://raw.githubusercontent.com/wiki/SplashSync/Magento1/Img/screenshot_7.png)
+
+If you have multiple servers, it is also possible to select multiple websites, this is done on at website level configuration.
+
+##### Products Synchronization
+
+If you decide to import Products from other sites, you must their default parameters. 
+
+* Default Attribute set
+* Default Warehouse
+
+![](https://raw.githubusercontent.com/wiki/SplashSync/Magento1/Img/screenshot_8.png)
 
 ### Check results of Self-Tests
 
-Each time you update your configuration, module will verify your parameters and ensure communication with Splash is working fine. 
-Ensure all tests are passed... this is critical!
+Once your module is ready, or each time you update your settings, you have to check your configuration. 
 
-![](https://raw.githubusercontent.com/wiki/SplashSync/Wordpress/img/screenshot_4.png)
+Each time you update your configuration, module will verify your parameters and ensure communication with Splash is working fine. 
+
+Ensure all tests are passed... this is critical! Also check the rest of your configuration, mainly Languages & Websites mapping.
+
+**Note** If you server wasn't connected yet, this will be done when loading this page. 
+
+![](https://raw.githubusercontent.com/wiki/SplashSync/Magento1/Img/screenshot_9.png)
