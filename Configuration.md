@@ -5,7 +5,7 @@
 
 Splash Module should be automatically enabled when you copy files on Magento. 
 
-If it doesn't, follow thiese two steps:
+If it doesn't, follow these two steps:
 * Clear Magento cache from **System >> Cache Management** 
 * Check Module declaration file is present on your server
 
@@ -15,7 +15,7 @@ If it doesn't, follow thiese two steps:
 
 ### Configure the Module 
 
-Splash Module configuration is located on **System >> Cache Management** then **Services >> Splash Sync Connector**. 
+Splash Module configuration is located on **System >> Configuration** then **Services >> Splash Sync Connector**. 
 
 ### Connect to your Splash Account
 
@@ -26,6 +26,10 @@ First, you need to create access keys for you module in our website. To do so, o
 Then, enter the keys on Plugin's configuration (take care not to forget any character). 
 
 ![](https://raw.githubusercontent.com/wiki/SplashSync/Magento1/Img/screenshot_3.png)
+
+##### Default Language
+
+Select which language package module should use for communication with Splash Server.
 
 ### Setup default Parameters
 
@@ -61,9 +65,11 @@ If you decide to import Customers from another site, you must define here the we
 
 If you have multiple servers, it is also possible to select multiple websites, this is done on at website level configuration.
 
+The server number is the one in the **#** column of your server list.
+
 ##### Products Synchronization
 
-If you decide to import Products from other sites, you must their default parameters. 
+If you decide to import Products from other sites, you must select their default parameters. 
 
 * Default Attribute set
 * Default Warehouse
@@ -73,6 +79,8 @@ If you decide to import Products from other sites, you must their default parame
 ### Check results of Self-Tests
 
 Once your module is ready, or each time you update your settings, you have to check your configuration. 
+
+To do so, goes to Module's Web Service page : **System >> Web Services >> SOAP - Splash Sync**
 
 Each time you update your configuration, module will verify your parameters and ensure communication with Splash is working fine. 
 
