@@ -6,12 +6,19 @@
 Splash Module should be automatically enabled when you copy files on Magento. 
 
 If it doesn't, follow these two steps:
-* Clear Magento cache from **System >> Cache Management** 
+* Clear Magento cache from **System >> Cache Management >> Configuration Cache** 
+
+<p align="center">
+    <img src="https://raw.githubusercontent.com/wiki/SplashSync/Magento1/Img/screenshot_10.png">
+</p>
+
 * Check Module declaration file is present on your server
 
 <p align="center">
     <img src="https://raw.githubusercontent.com/wiki/SplashSync/Magento1/Img/screenshot_1.png">
 </p>
+
+If you have "404 Error" when accessing module configuration page, just **Logout & Login** in order to update ACL configuration.
 
 ### Configure the Module 
 
